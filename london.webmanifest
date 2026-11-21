@@ -1,0 +1,16 @@
+{
+  "id": "/SMSS.London/",
+  "name": "London Study Abroad",
+  "short_name": "London",
+  "start_url": "/SMSS.London/",
+  "scope": "/SMSS.London/",
+  "display": "standalone",
+  "icons": [
+    {
+      "src": "/SMSS.London/london-apple-touch-v2.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
